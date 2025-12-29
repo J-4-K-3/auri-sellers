@@ -1,0 +1,150 @@
+/* Global CSS Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--theme-background);
+  color: var(--theme-text);
+  line-height: 1.6;
+}
+
+/* Hide native scrollbar indicators on web for a cleaner UI */
+html, body {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Webkit browsers */
+body::-webkit-scrollbar {
+  display: none;
+}
+
+#root {
+  height: 100%;
+}
+
+/* Button reset */
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Input reset */
+input {
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+/* Textarea and select styles */
+textarea {
+  font-family: inherit;
+  border: none;
+  outline: none;
+  resize: vertical;
+}
+
+select {
+  font-family: inherit;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Link reset */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* LoadingGradientScreen styles */
+.loading-container {
+  flex: 1;
+  min-height: 100vh;
+  background-color: #FFC14D; /* gold from tokens */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-gradient {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFC14D, #FF8A65, #F76E8E);
+}
+
+.loading-logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.loading-logo {
+  font-size: 42px;
+  font-weight: 700;
+  color: #0F1220; /* slate900 */
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+.loading-tagline {
+  color: rgba(15,18,32,0.7);
+  font-size: 16px;
+  margin: 0;
+  text-align: center;
+}
+
+.loading-wave {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  bottom: 120px;
+  opacity: 0.4;
+  border-radius: 50%;
+}
+
+.loading-wave-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(255,255,255,0.2), rgba(255,255,255,0.05));
+  border-radius: 50%;
+}
+
+/* Modal scrollbar hide */
+.modal-container {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.modal-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Scrollable card scrollbar hide */
+.scrollable-card {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollable-card::-webkit-scrollbar {
+  display: none;
+}

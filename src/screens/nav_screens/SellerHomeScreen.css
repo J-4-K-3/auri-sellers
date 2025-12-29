@@ -1,0 +1,226 @@
+.seller-home-container {
+  flex: 1;
+  background-color: #f9fafb;
+  padding: 16px;
+  min-height: calc(100vh - 80px); /* Subtract bottom navigation height */
+}
+
+.header {
+  margin-bottom: 24px;
+  padding-top: 20px;
+}
+
+.header-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.header-subtitle {
+  font-size: 16px;
+  color: #6b7280;
+}
+
+.section-card {
+  margin-bottom: 16px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+.stats-row {
+  display: flex;
+  justify-content: space-around;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-number {
+  font-size: 32px;
+  font-weight: bold;
+  color: #6366f1;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+.money-row {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 16px;
+}
+
+.money-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.money-amount {
+  font-size: 24px;
+  font-weight: bold;
+  color: #059669;
+}
+
+.money-label {
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+.withdraw-button {
+  margin-top: 8px;
+}
+
+.action-card {
+  margin-bottom: 16px;
+  padding: 20px;
+  background-color: #eff6ff;
+  border-radius: 8px;
+}
+
+.action-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e40af;
+  margin-bottom: 8px;
+}
+
+.action-description {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 16px;
+  line-height: 20px;
+}
+
+.action-button {
+  margin-top: 8px;
+}
+
+.empty-state-card {
+  margin-bottom: 16px;
+  padding: 24px;
+  background-color: #f3f4f6;
+  border-radius: 8px;
+  align-items: center;
+  text-align: center;
+}
+
+.empty-state-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.empty-state-description {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 20px;
+  line-height: 22px;
+}
+
+.empty-state-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Button Styles */
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #6366f1;
+  color: white;
+}
+
+.btn:hover {
+  background-color: #5856eb;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid #6366f1;
+  color: #6366f1;
+}
+
+.btn-outline:hover {
+  background-color: #6366f1;
+  color: white;
+}
+
+/* Card Styles */
+.card {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+  .seller-home-container {
+    padding: 12px;
+  }
+  
+  .header-title {
+    font-size: 24px;
+  }
+  
+  .header-subtitle {
+    font-size: 14px;
+  }
+  
+  .section-card {
+    padding: 16px;
+  }
+  
+  .stats-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .money-row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .stat-number {
+    font-size: 28px;
+  }
+  
+  .money-amount {
+    font-size: 20px;
+  }
+  
+  .empty-state-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .empty-state-actions .btn {
+    width: 100%;
+    max-width: 200px;
+  }
+}
