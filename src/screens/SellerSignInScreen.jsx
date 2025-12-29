@@ -433,23 +433,24 @@ mary@example.com - family"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="Enter your email"
-            keyboardType="email-address"
+            type="email"
           />
           <Input
             label="Password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             placeholder="Enter your password"
-            secureTextEntry
+            type="password"
           />
           <p
-            onClick={() => setIsModalOpen(true)}
+            //onClick={() => setIsModalOpen(true)}
             style={{
               textAlign: "left",
               color: theme.subText,
               marginBottom: spacing.sm,
               fontWeight: "400",
               cursor: "pointer",
+              opacity: 0.75
             }}
           >
             Trouble signing in?
@@ -459,7 +460,7 @@ mary@example.com - family"
             title="Sign in"
             //onPress={handleSignIn}
             loading={loading}
-            style={[styles.button, { opacity: 0.75 }]}
+            style={styles.button}
           />
         </div>
 

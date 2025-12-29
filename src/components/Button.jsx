@@ -9,6 +9,7 @@ const gradientMap = {
 
 export const Button = ({
   title,
+  onClick,
   onPress,
   variant = 'primary',
   loading = false,
@@ -25,8 +26,10 @@ export const Button = ({
         flexDirection: 'row',
         alignItems: 'center',
         justifyContent: 'center',
-        paddingVertical: spacing.lg,
-        paddingHorizontal: spacing.xl,
+        paddingTop: spacing.lg,
+        paddingBottom: spacing.lg,
+        paddingLeft: spacing.xl,
+        paddingRight: spacing.xl,
         borderRadius: radii.pill,
         gap: spacing.md,
         //display: 'flex',

@@ -1,6 +1,7 @@
 import React from 'react';
 import { useAppTheme } from '../theme/ThemeProvider.jsx';
 import { radii, spacing } from '../theme/tokens';
+import './Input.css';
 
 export const Input = React.forwardRef(({ label, error, style, ...props }, ref) => {
   const theme = useAppTheme();
@@ -19,7 +20,6 @@ export const Input = React.forwardRef(({ label, error, style, ...props }, ref) =
       )}
       <input
         ref={ref}
-        placeholderTextColor={theme.subText}
         style={{
           backgroundColor: theme.card,
           borderRadius: radii.input,
@@ -31,7 +31,6 @@ export const Input = React.forwardRef(({ label, error, style, ...props }, ref) =
           fontSize: 16,
           outline: 'none',
           width: '100%',
-          ...style,
         }}
         {...props}
       />
