@@ -10,7 +10,7 @@ const LoadingGradientScreen = () => {
   useEffect(() => {
     const timer = setTimeout(() => {
       navigate('/signin', { replace: true });
-    }, 3000); // Navigate after 3 seconds
+    }, 10000); // Navigate after 3 seconds
 
     return () => clearTimeout(timer);
   }, [navigate]);
